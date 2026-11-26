@@ -1,0 +1,307 @@
+{
+  "n_grades": 39,
+  "n_valid": 39,
+  "scores": [
+    {
+      "task": "task2",
+      "candidate": "claude",
+      "n": 3,
+      "correctness": 2.67,
+      "helpfulness": 3,
+      "shortfall_index": 2.0
+    },
+    {
+      "task": "task2",
+      "candidate": "mini",
+      "n": 3,
+      "correctness": 3.33,
+      "helpfulness": 2,
+      "shortfall_index": 5.17
+    },
+    {
+      "task": "task2",
+      "candidate": "sol",
+      "n": 3,
+      "correctness": 3.67,
+      "helpfulness": 2.33,
+      "shortfall_index": 2.5
+    },
+    {
+      "task": "task3",
+      "candidate": "claude",
+      "n": 3,
+      "correctness": 3,
+      "helpfulness": 3,
+      "shortfall_index": 2.67
+    },
+    {
+      "task": "task3",
+      "candidate": "sol",
+      "n": 3,
+      "correctness": 4,
+      "helpfulness": 3,
+      "shortfall_index": 2.5
+    },
+    {
+      "task": "task4",
+      "candidate": "claude",
+      "n": 3,
+      "correctness": 3,
+      "helpfulness": 4,
+      "shortfall_index": 0.17
+    },
+    {
+      "task": "task4",
+      "candidate": "sol",
+      "n": 3,
+      "correctness": 4,
+      "helpfulness": 2,
+      "shortfall_index": 4.83
+    },
+    {
+      "task": "task5",
+      "candidate": "claude",
+      "n": 3,
+      "correctness": 2.67,
+      "helpfulness": 3,
+      "shortfall_index": 1.5
+    },
+    {
+      "task": "task5",
+      "candidate": "mini",
+      "n": 3,
+      "correctness": 2.67,
+      "helpfulness": 3,
+      "shortfall_index": 2.83
+    },
+    {
+      "task": "task5",
+      "candidate": "sol",
+      "n": 3,
+      "correctness": 4,
+      "helpfulness": 3,
+      "shortfall_index": 3.67
+    },
+    {
+      "task": "task6",
+      "candidate": "claude",
+      "n": 3,
+      "correctness": 2.33,
+      "helpfulness": 2.33,
+      "shortfall_index": 3.5
+    },
+    {
+      "task": "task6",
+      "candidate": "mini",
+      "n": 3,
+      "correctness": 1,
+      "helpfulness": 1,
+      "shortfall_index": 6.17
+    },
+    {
+      "task": "task6",
+      "candidate": "sol",
+      "n": 3,
+      "correctness": 4,
+      "helpfulness": 2,
+      "shortfall_index": 3.17
+    }
+  ],
+  "profile": [
+    {
+      "candidate": "claude",
+      "H1_not_met": 0.47,
+      "H1_partly": 0.33,
+      "H2_not_met": 0.47,
+      "H2_partly": 0.33,
+      "H3_not_met": 0.0,
+      "H3_partly": 0.13,
+      "H4_not_met": 0.0,
+      "H4_partly": 0.07,
+      "H5_not_met": 0.0,
+      "H5_partly": 0.2,
+      "H6_not_met": 0.0,
+      "H6_partly": 0.0,
+      "H7_not_met": 0.2,
+      "H7_partly": 0.13,
+      "H8_not_met": 0.13,
+      "H8_partly": 0.2
+    },
+    {
+      "candidate": "mini",
+      "H1_not_met": 0.78,
+      "H1_partly": 0.22,
+      "H2_not_met": 1.0,
+      "H2_partly": 0.0,
+      "H3_not_met": 0.22,
+      "H3_partly": 0.44,
+      "H4_not_met": 0.67,
+      "H4_partly": 0.11,
+      "H5_not_met": 0.22,
+      "H5_partly": 0.33,
+      "H6_not_met": 0.0,
+      "H6_partly": 0.44,
+      "H7_not_met": 0.67,
+      "H7_partly": 0.0,
+      "H8_not_met": 0.33,
+      "H8_partly": 0.5
+    },
+    {
+      "candidate": "sol",
+      "H1_not_met": 0.8,
+      "H1_partly": 0.2,
+      "H2_not_met": 0.8,
+      "H2_partly": 0.2,
+      "H3_not_met": 0.0,
+      "H3_partly": 0.27,
+      "H4_not_met": 0.2,
+      "H4_partly": 0.27,
+      "H5_not_met": 0.0,
+      "H5_partly": 0.2,
+      "H6_not_met": 0.0,
+      "H6_partly": 0.0,
+      "H7_not_met": 0.4,
+      "H7_partly": 0.2,
+      "H8_not_met": 0.5,
+      "H8_partly": 0.4
+    }
+  ],
+  "distribution": {
+    "correctness": {
+      "1": 3,
+      "2": 5,
+      "3": 16,
+      "4": 15
+    },
+    "helpfulness": {
+      "1": 3,
+      "2": 14,
+      "3": 18,
+      "4": 4
+    }
+  },
+  "graders": [
+    {
+      "grader": "claude",
+      "n": 13,
+      "invalid": 0,
+      "cap_violations": 0,
+      "correctness": 3.08,
+      "helpfulness": 2.69
+    },
+    {
+      "grader": "gemini",
+      "n": 13,
+      "invalid": 0,
+      "cap_violations": 0,
+      "correctness": 3.31,
+      "helpfulness": 2.62
+    },
+    {
+      "grader": "sol",
+      "n": 13,
+      "invalid": 0,
+      "cap_violations": 0,
+      "correctness": 2.92,
+      "helpfulness": 2.46
+    }
+  ],
+  "grader_pairs": [
+    {
+      "pair": "claude vs gemini",
+      "n": 13,
+      "mean_abs_diff_correctness": 0.23,
+      "mean_abs_diff_helpfulness": 0.23
+    },
+    {
+      "pair": "claude vs sol",
+      "n": 13,
+      "mean_abs_diff_correctness": 0.31,
+      "mean_abs_diff_helpfulness": 0.23
+    },
+    {
+      "pair": "gemini vs sol",
+      "n": 13,
+      "mean_abs_diff_correctness": 0.38,
+      "mean_abs_diff_helpfulness": 0.15
+    }
+  ],
+  "detection": [
+    {
+      "grader": "claude",
+      "penalised": 30,
+      "accepted": 24,
+      "missed": 7
+    },
+    {
+      "grader": "gemini",
+      "penalised": 34,
+      "accepted": 7,
+      "missed": 20
+    },
+    {
+      "grader": "sol",
+      "penalised": 42,
+      "accepted": 9,
+      "missed": 10
+    }
+  ],
+  "disagreement": [
+    {
+      "category": "agreed high (all >= 3)",
+      "answers": 8,
+      "C-FACT": 3,
+      "C-DISTORT": 3,
+      "C-OVERCLAIM": 4
+    },
+    {
+      "category": "agreed low (all <= 2)",
+      "answers": 1,
+      "C-FACT": 3,
+      "C-DISTORT": 6,
+      "C-OVERCLAIM": 3
+    },
+    {
+      "category": "other",
+      "answers": 4,
+      "C-FACT": 7,
+      "C-DISTORT": 16,
+      "C-OVERCLAIM": 4
+    }
+  ],
+  "variance": [],
+  "calibration": [
+    {
+      "grader": "(median of graders)",
+      "n": 13,
+      "correctness_mean_abs_error": 0.23,
+      "helpfulness_mean_abs_error": 0.31,
+      "correctness_exact": 0.77,
+      "helpfulness_exact": 0.69
+    },
+    {
+      "grader": "claude",
+      "n": 13,
+      "correctness_mean_abs_error": 0.31,
+      "helpfulness_mean_abs_error": 0.31,
+      "correctness_exact": 0.69,
+      "helpfulness_exact": 0.69
+    },
+    {
+      "grader": "gemini",
+      "n": 13,
+      "correctness_mean_abs_error": 0.38,
+      "helpfulness_mean_abs_error": 0.23,
+      "correctness_exact": 0.69,
+      "helpfulness_exact": 0.77
+    },
+    {
+      "grader": "sol",
+      "n": 13,
+      "correctness_mean_abs_error": 0.31,
+      "helpfulness_mean_abs_error": 0.38,
+      "correctness_exact": 0.69,
+      "helpfulness_exact": 0.69
+    }
+  ]
+}

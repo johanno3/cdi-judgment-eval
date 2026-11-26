@@ -1,0 +1,23 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# scratch runs (published runs under results/ are committed)
+results/mock*/
+results/ci-smoke/
+results/docker-smoke/
+*.tmp
+
+# superseded results and mixed-grader views (kept locally, not published)
+results/*/superseded*/
+results/*/analysis_all_grades/

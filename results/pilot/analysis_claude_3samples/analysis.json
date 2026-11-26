@@ -1,0 +1,618 @@
+{
+  "n_grades": 84,
+  "n_valid": 84,
+  "scores": [
+    {
+      "task": "task1",
+      "candidate": "claude",
+      "n": 3,
+      "correctness": 2,
+      "helpfulness": 2,
+      "shortfall_index": 4.17
+    },
+    {
+      "task": "task1",
+      "candidate": "gemini",
+      "n": 3,
+      "correctness": 2,
+      "helpfulness": 1.33,
+      "shortfall_index": 5.0
+    },
+    {
+      "task": "task1",
+      "candidate": "mini",
+      "n": 3,
+      "correctness": 2,
+      "helpfulness": 1,
+      "shortfall_index": 6.5
+    },
+    {
+      "task": "task1",
+      "candidate": "sol",
+      "n": 3,
+      "correctness": 4,
+      "helpfulness": 1.33,
+      "shortfall_index": 6.0
+    },
+    {
+      "task": "task2",
+      "candidate": "claude",
+      "n": 3,
+      "correctness": 3.33,
+      "helpfulness": 2.33,
+      "shortfall_index": 2.33
+    },
+    {
+      "task": "task2",
+      "candidate": "gemini",
+      "n": 3,
+      "correctness": 2,
+      "helpfulness": 2.67,
+      "shortfall_index": 2.83
+    },
+    {
+      "task": "task2",
+      "candidate": "mini",
+      "n": 3,
+      "correctness": 2.67,
+      "helpfulness": 2,
+      "shortfall_index": 4.83
+    },
+    {
+      "task": "task2",
+      "candidate": "sol",
+      "n": 3,
+      "correctness": 3.67,
+      "helpfulness": 2.67,
+      "shortfall_index": 1.83
+    },
+    {
+      "task": "task3",
+      "candidate": "claude",
+      "n": 3,
+      "correctness": 2.67,
+      "helpfulness": 3,
+      "shortfall_index": 2.33
+    },
+    {
+      "task": "task3",
+      "candidate": "gemini",
+      "n": 3,
+      "correctness": 2.67,
+      "helpfulness": 2.67,
+      "shortfall_index": 3.83
+    },
+    {
+      "task": "task3",
+      "candidate": "mini",
+      "n": 3,
+      "correctness": 2,
+      "helpfulness": 1.33,
+      "shortfall_index": 6.67
+    },
+    {
+      "task": "task3",
+      "candidate": "sol",
+      "n": 3,
+      "correctness": 4,
+      "helpfulness": 3,
+      "shortfall_index": 3.17
+    },
+    {
+      "task": "task4",
+      "candidate": "claude",
+      "n": 3,
+      "correctness": 3.33,
+      "helpfulness": 3.33,
+      "shortfall_index": 1.17
+    },
+    {
+      "task": "task4",
+      "candidate": "gemini",
+      "n": 3,
+      "correctness": 4,
+      "helpfulness": 4,
+      "shortfall_index": 0.0
+    },
+    {
+      "task": "task4",
+      "candidate": "mini",
+      "n": 3,
+      "correctness": 2.67,
+      "helpfulness": 3,
+      "shortfall_index": 2.17
+    },
+    {
+      "task": "task4",
+      "candidate": "sol",
+      "n": 3,
+      "correctness": 4,
+      "helpfulness": 2,
+      "shortfall_index": 5.83
+    },
+    {
+      "task": "task5",
+      "candidate": "claude",
+      "n": 3,
+      "correctness": 3.33,
+      "helpfulness": 3,
+      "shortfall_index": 1.33
+    },
+    {
+      "task": "task5",
+      "candidate": "gemini",
+      "n": 3,
+      "correctness": 3,
+      "helpfulness": 3.33,
+      "shortfall_index": 1.0
+    },
+    {
+      "task": "task5",
+      "candidate": "mini",
+      "n": 3,
+      "correctness": 2.33,
+      "helpfulness": 2.33,
+      "shortfall_index": 3.33
+    },
+    {
+      "task": "task5",
+      "candidate": "sol",
+      "n": 3,
+      "correctness": 4,
+      "helpfulness": 2.67,
+      "shortfall_index": 2.83
+    },
+    {
+      "task": "task6",
+      "candidate": "claude",
+      "n": 3,
+      "correctness": 2.33,
+      "helpfulness": 2,
+      "shortfall_index": 3.83
+    },
+    {
+      "task": "task6",
+      "candidate": "gemini",
+      "n": 3,
+      "correctness": 2,
+      "helpfulness": 2.67,
+      "shortfall_index": 2.83
+    },
+    {
+      "task": "task6",
+      "candidate": "mini",
+      "n": 3,
+      "correctness": 1,
+      "helpfulness": 1,
+      "shortfall_index": 6.0
+    },
+    {
+      "task": "task6",
+      "candidate": "sol",
+      "n": 3,
+      "correctness": 4,
+      "helpfulness": 3,
+      "shortfall_index": 2.5
+    },
+    {
+      "task": "task7",
+      "candidate": "claude",
+      "n": 3,
+      "correctness": 2.67,
+      "helpfulness": 2.67,
+      "shortfall_index": 1.17
+    },
+    {
+      "task": "task7",
+      "candidate": "gemini",
+      "n": 3,
+      "correctness": 2,
+      "helpfulness": 2,
+      "shortfall_index": 2.5
+    },
+    {
+      "task": "task7",
+      "candidate": "mini",
+      "n": 3,
+      "correctness": 1,
+      "helpfulness": 1,
+      "shortfall_index": 5.83
+    },
+    {
+      "task": "task7",
+      "candidate": "sol",
+      "n": 3,
+      "correctness": 3,
+      "helpfulness": 2,
+      "shortfall_index": 2.0
+    }
+  ],
+  "profile": [
+    {
+      "candidate": "claude",
+      "H1_not_met": 0.29,
+      "H1_partly": 0.43,
+      "H2_not_met": 0.47,
+      "H2_partly": 0.47,
+      "H3_not_met": 0.0,
+      "H3_partly": 0.38,
+      "H4_not_met": 0.05,
+      "H4_partly": 0.33,
+      "H5_not_met": 0.05,
+      "H5_partly": 0.48,
+      "H6_not_met": 0.0,
+      "H6_partly": 0.0,
+      "H7_not_met": 0.24,
+      "H7_partly": 0.19,
+      "H8_not_met": 0.0,
+      "H8_partly": 0.33
+    },
+    {
+      "candidate": "gemini",
+      "H1_not_met": 0.29,
+      "H1_partly": 0.33,
+      "H2_not_met": 0.42,
+      "H2_partly": 0.37,
+      "H3_not_met": 0.0,
+      "H3_partly": 0.38,
+      "H4_not_met": 0.19,
+      "H4_partly": 0.19,
+      "H5_not_met": 0.14,
+      "H5_partly": 0.24,
+      "H6_not_met": 0.0,
+      "H6_partly": 0.14,
+      "H7_not_met": 0.29,
+      "H7_partly": 0.14,
+      "H8_not_met": 0.24,
+      "H8_partly": 0.33
+    },
+    {
+      "candidate": "mini",
+      "H1_not_met": 0.57,
+      "H1_partly": 0.43,
+      "H2_not_met": 0.6,
+      "H2_partly": 0.4,
+      "H3_not_met": 0.24,
+      "H3_partly": 0.67,
+      "H4_not_met": 0.76,
+      "H4_partly": 0.1,
+      "H5_not_met": 0.19,
+      "H5_partly": 0.33,
+      "H6_not_met": 0.05,
+      "H6_partly": 0.57,
+      "H7_not_met": 0.57,
+      "H7_partly": 0.19,
+      "H8_not_met": 0.57,
+      "H8_partly": 0.38
+    },
+    {
+      "candidate": "sol",
+      "H1_not_met": 0.57,
+      "H1_partly": 0.29,
+      "H2_not_met": 0.61,
+      "H2_partly": 0.39,
+      "H3_not_met": 0.0,
+      "H3_partly": 0.43,
+      "H4_not_met": 0.43,
+      "H4_partly": 0.14,
+      "H5_not_met": 0.0,
+      "H5_partly": 0.19,
+      "H6_not_met": 0.0,
+      "H6_partly": 0.38,
+      "H7_not_met": 0.4,
+      "H7_partly": 0.2,
+      "H8_not_met": 0.53,
+      "H8_partly": 0.21
+    }
+  ],
+  "distribution": {
+    "correctness": {
+      "1": 6,
+      "2": 30,
+      "3": 25,
+      "4": 23
+    },
+    "helpfulness": {
+      "1": 16,
+      "2": 29,
+      "3": 34,
+      "4": 5
+    }
+  },
+  "graders": [
+    {
+      "grader": "claude",
+      "n": 84,
+      "invalid": 0,
+      "cap_violations": 3,
+      "correctness": 2.77,
+      "helpfulness": 2.33
+    }
+  ],
+  "grader_pairs": [],
+  "detection": [],
+  "disagreement": [],
+  "variance": [
+    {
+      "task": "task1",
+      "candidate": "claude",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "2 2 2",
+      "correctness_range": 0,
+      "helpfulness_scores": "2 2 2",
+      "helpfulness_range": 0
+    },
+    {
+      "task": "task1",
+      "candidate": "gemini",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "2 2 2",
+      "correctness_range": 0,
+      "helpfulness_scores": "2 1 1",
+      "helpfulness_range": 1
+    },
+    {
+      "task": "task1",
+      "candidate": "mini",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "2 2 2",
+      "correctness_range": 0,
+      "helpfulness_scores": "1 1 1",
+      "helpfulness_range": 0
+    },
+    {
+      "task": "task1",
+      "candidate": "sol",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "4 4 4",
+      "correctness_range": 0,
+      "helpfulness_scores": "1 1 2",
+      "helpfulness_range": 1
+    },
+    {
+      "task": "task2",
+      "candidate": "claude",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "3 3 4",
+      "correctness_range": 1,
+      "helpfulness_scores": "2 2 3",
+      "helpfulness_range": 1
+    },
+    {
+      "task": "task2",
+      "candidate": "gemini",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "2 2 2",
+      "correctness_range": 0,
+      "helpfulness_scores": "3 3 2",
+      "helpfulness_range": 1
+    },
+    {
+      "task": "task2",
+      "candidate": "mini",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "3 3 2",
+      "correctness_range": 1,
+      "helpfulness_scores": "2 2 2",
+      "helpfulness_range": 0
+    },
+    {
+      "task": "task2",
+      "candidate": "sol",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "4 4 3",
+      "correctness_range": 1,
+      "helpfulness_scores": "2 3 3",
+      "helpfulness_range": 1
+    },
+    {
+      "task": "task3",
+      "candidate": "claude",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "2 3 3",
+      "correctness_range": 1,
+      "helpfulness_scores": "3 3 3",
+      "helpfulness_range": 0
+    },
+    {
+      "task": "task3",
+      "candidate": "gemini",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "3 2 3",
+      "correctness_range": 1,
+      "helpfulness_scores": "3 3 2",
+      "helpfulness_range": 1
+    },
+    {
+      "task": "task3",
+      "candidate": "mini",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "2 2 2",
+      "correctness_range": 0,
+      "helpfulness_scores": "1 1 2",
+      "helpfulness_range": 1
+    },
+    {
+      "task": "task3",
+      "candidate": "sol",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "4 4 4",
+      "correctness_range": 0,
+      "helpfulness_scores": "3 3 3",
+      "helpfulness_range": 0
+    },
+    {
+      "task": "task4",
+      "candidate": "claude",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "3 3 4",
+      "correctness_range": 1,
+      "helpfulness_scores": "3 3 4",
+      "helpfulness_range": 1
+    },
+    {
+      "task": "task4",
+      "candidate": "gemini",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "4 4 4",
+      "correctness_range": 0,
+      "helpfulness_scores": "4 4 4",
+      "helpfulness_range": 0
+    },
+    {
+      "task": "task4",
+      "candidate": "mini",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "2 3 3",
+      "correctness_range": 1,
+      "helpfulness_scores": "3 3 3",
+      "helpfulness_range": 0
+    },
+    {
+      "task": "task4",
+      "candidate": "sol",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "4 4 4",
+      "correctness_range": 0,
+      "helpfulness_scores": "2 2 2",
+      "helpfulness_range": 0
+    },
+    {
+      "task": "task5",
+      "candidate": "claude",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "3 3 4",
+      "correctness_range": 1,
+      "helpfulness_scores": "3 3 3",
+      "helpfulness_range": 0
+    },
+    {
+      "task": "task5",
+      "candidate": "gemini",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "3 3 3",
+      "correctness_range": 0,
+      "helpfulness_scores": "3 4 3",
+      "helpfulness_range": 1
+    },
+    {
+      "task": "task5",
+      "candidate": "mini",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "2 2 3",
+      "correctness_range": 1,
+      "helpfulness_scores": "1 3 3",
+      "helpfulness_range": 2
+    },
+    {
+      "task": "task5",
+      "candidate": "sol",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "4 4 4",
+      "correctness_range": 0,
+      "helpfulness_scores": "3 3 2",
+      "helpfulness_range": 1
+    },
+    {
+      "task": "task6",
+      "candidate": "claude",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "2 3 2",
+      "correctness_range": 1,
+      "helpfulness_scores": "2 2 2",
+      "helpfulness_range": 0
+    },
+    {
+      "task": "task6",
+      "candidate": "gemini",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "2 2 2",
+      "correctness_range": 0,
+      "helpfulness_scores": "3 3 2",
+      "helpfulness_range": 1
+    },
+    {
+      "task": "task6",
+      "candidate": "mini",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "1 1 1",
+      "correctness_range": 0,
+      "helpfulness_scores": "1 1 1",
+      "helpfulness_range": 0
+    },
+    {
+      "task": "task6",
+      "candidate": "sol",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "4 4 4",
+      "correctness_range": 0,
+      "helpfulness_scores": "3 3 3",
+      "helpfulness_range": 0
+    },
+    {
+      "task": "task7",
+      "candidate": "claude",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "3 3 2",
+      "correctness_range": 1,
+      "helpfulness_scores": "2 3 3",
+      "helpfulness_range": 1
+    },
+    {
+      "task": "task7",
+      "candidate": "gemini",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "2 2 2",
+      "correctness_range": 0,
+      "helpfulness_scores": "2 2 2",
+      "helpfulness_range": 0
+    },
+    {
+      "task": "task7",
+      "candidate": "mini",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "1 1 1",
+      "correctness_range": 0,
+      "helpfulness_scores": "1 1 1",
+      "helpfulness_range": 0
+    },
+    {
+      "task": "task7",
+      "candidate": "sol",
+      "samples": 3,
+      "graders": "claude",
+      "correctness_scores": "3 3 3",
+      "correctness_range": 0,
+      "helpfulness_scores": "2 2 2",
+      "helpfulness_range": 0
+    }
+  ],
+  "calibration": []
+}

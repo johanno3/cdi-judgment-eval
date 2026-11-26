@@ -1,0 +1,4 @@
+candidate,H1_not_met,H1_partly,H2_not_met,H2_partly,H3_not_met,H3_partly,H4_not_met,H4_partly,H5_not_met,H5_partly,H6_not_met,H6_partly,H7_not_met,H7_partly,H8_not_met,H8_partly
+claude,0.47,0.33,0.47,0.33,0.0,0.13,0.0,0.07,0.0,0.2,0.0,0.0,0.2,0.13,0.13,0.2
+mini,0.78,0.22,1.0,0.0,0.22,0.44,0.67,0.11,0.22,0.33,0.0,0.44,0.67,0.0,0.33,0.5
+sol,0.8,0.2,0.8,0.2,0.0,0.27,0.2,0.27,0.0,0.2,0.0,0.0,0.4,0.2,0.5,0.4

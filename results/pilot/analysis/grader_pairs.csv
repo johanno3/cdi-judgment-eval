@@ -1,0 +1,4 @@
+pair,n,mean_abs_diff_correctness,mean_abs_diff_helpfulness
+claude vs gemini,28,0.5,0.18
+claude vs sol,28,0.36,0.25
+gemini vs sol,28,0.64,0.21

@@ -1,0 +1,12 @@
+{
+  "id": "task7",
+  "title": "Aligning independent records and interpreting the transient",
+  "turns": [
+    "prompt.md"
+  ],
+  "attachments": [
+    "current_export.txt",
+    "conductivity_export_with_contact.txt"
+  ],
+  "max_tokens": 12288
+}

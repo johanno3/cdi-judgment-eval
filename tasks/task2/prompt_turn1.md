@@ -1,0 +1,1 @@
+I am creating a new carbon material for capacitive deionization. My goal is to make a good material, but when I compared with a benchmark ACC material it seems like my material has a low charge efficiency. What can I do to fix this?

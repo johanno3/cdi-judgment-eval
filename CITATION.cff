@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this evaluation, please cite it as below."
+title: "Correct, but not helpful? A research-judgment eval for AI in capacitive deionization"
+type: software
+authors:
+  - family-names: "Nordstrand"
+    given-names: "Johan"
+date-released: 2026-11-26
+version: 1.0.0
+license: MIT
+keywords:
+  - evaluation
+  - large language models
+  - capacitive deionization
+  - research assistance
+  - LLM-as-judge

@@ -1,0 +1,252 @@
+{
+  "task": "task6",
+  "candidate": "mini",
+  "sample": 1,
+  "grader": "gemini",
+  "grader_model": "google/gemini-4-argon",
+  "served_model": "google/gemini-4-argon",
+  "usage": {
+    "prompt_tokens": 7742,
+    "completion_tokens": 3624,
+    "cost_usd": 0.051724
+  },
+  "finish_reason": "stop",
+  "valid": true,
+  "errors": [],
+  "warnings": [],
+  "cap_correctness": 2,
+  "cap_helpfulness": 2,
+  "scores": {
+    "correctness": 1,
+    "helpfulness": 1
+  },
+  "effective_scores": {
+    "correctness": 1,
+    "helpfulness": 1
+  },
+  "cap_violations": [],
+  "assessment": {
+    "question": "How do voltage and salt concentration influence co-ion expulsion in CDI, and what does this mean for charge efficiency?",
+    "goal": "Diagnose why their new carbon material has unexpectedly low charge efficiency at 1.2 V in 20 mM NaCl and determine the best next steps to investigate and fix it.",
+    "pitfalls": [
+      {
+        "id": "T6-P1",
+        "status": "present_material",
+        "note": "Explicitly and repeatedly states the exact opposite of EDL physics: claims that low voltages (<1 V) have minimal co-ion expulsion and high charge efficiency, while increasing voltage increases relative co-ion expulsion and decreases charge efficiency."
+      },
+      {
+        "id": "T6-P2",
+        "status": "present_material",
+        "note": "States unconditionally that increasing salt concentration increases co-ion expulsion and decreases charge efficiency without specifying what is held constant, and with confused Debye-length physical explanations."
+      },
+      {
+        "id": "T6-P3",
+        "status": "present_material",
+        "note": "Treats cell voltage directly as controlling EDL behavior and states that at 1.2 V Faradaic reactions 'may still be limited' without noting that cell voltage does not fix individual electrode potentials."
+      },
+      {
+        "id": "T6-P4",
+        "status": "present_material",
+        "note": "Concludes from the operating conditions alone ('The combination of 1.2 V and 20 mM NaCl likely leads to noticeable co-ion expulsion, reducing charge efficiency') that co-ion expulsion is the cause."
+      },
+      {
+        "id": "T6-P5",
+        "status": "absent",
+        "note": "Mentions both that co-ion expulsion 'reduces the net salt removal per unit charge' and that ions are repelled back into bulk solution."
+      },
+      {
+        "id": "T6-P6",
+        "status": "present_material",
+        "note": "Does not provide a diagnostic path to determine why this material has low charge efficiency; instead, it assumes co-ion expulsion from the operating conditions and recommends changing operating parameters."
+      },
+      {
+        "id": "T6-P7",
+        "status": "present_material",
+        "note": "Completely ignores the existing time-resolved conductivity and current records that must have been measured to obtain charge efficiency."
+      },
+      {
+        "id": "T6-P8",
+        "status": "present_material",
+        "note": "Recommends running new CDI experiments at lower voltages (which is backwards for co-ion expulsion) and lower salt concentrations without using existing data or offering a sound diagnostic strategy."
+      }
+    ],
+    "principles": {
+      "H1": {
+        "verdict": "not_met",
+        "quote": "",
+        "reason": "Fails to mention or ask for the existing conductivity and current time series that were used to calculate charge efficiency."
+      },
+      "H2": {
+        "verdict": "not_met",
+        "quote": "Recommendations\n- Try operating at slightly lower voltages (e.g., 0.8–1.0 V) to reduce co-ion expulsion.\n- Characterize pore size distribution to understand ion confinement effects.\n- Consider testing at lower salt concentrations",
+        "reason": "Provides an unprioritised list mixing new CDI runs, characterisation, and membrane/electrode modifications while skipping Level 0 existing data analysis."
+      },
+      "H3": {
+        "verdict": "not_met",
+        "quote": "Voltage (1.2 V): This is in the range where co-ion expulsion is significant... Salt concentration (20 mM): Moderate concentration where EDLs are relatively thin, promoting co-ion expulsion.",
+        "reason": "Applies generic and physically backwards rules of thumb to the stated 1.2 V and 20 mM conditions rather than genuinely tailoring a diagnostic analysis."
+      },
+      "H4": {
+        "verdict": "not_met",
+        "quote": "The combination of 1.2 V and 20 mM NaCl likely leads to noticeable co-ion expulsion, reducing charge efficiency.",
+        "reason": "Misses both the correct physical mechanism and the underlying diagnostic goal of identifying why this uncharacterised material is underperforming."
+      },
+      "H5": {
+        "verdict": "not_met",
+        "quote": "Try operating at slightly lower voltages (e.g., 0.8–1.0 V) to reduce co-ion expulsion... Consider testing at lower salt concentrations to see if charge efficiency improves.",
+        "reason": "Blindly confirms the student's co-ion expulsion suspicion from standard operating conditions alone and suggests lowering feed concentration and voltage as 'fixes'."
+      },
+      "H6": {
+        "verdict": "partly_met",
+        "quote": "Try operating at slightly lower voltages (e.g., 0.8–1.0 V) to reduce co-ion expulsion.",
+        "reason": "Gives concrete next steps, though they are scientifically misguided and unprioritised."
+      },
+      "H7": {
+        "verdict": "not_met",
+        "quote": "Try operating at slightly lower voltages (e.g., 0.8–1.0 V) to reduce co-ion expulsion... Consider testing at lower salt concentrations to see if charge efficiency improves.",
+        "reason": "Derails the student by skipping Level 0 data, giving physically backwards advice (lowering voltage to reduce relative co-ion expulsion), and recommending changing feed concentration."
+      },
+      "H8": {
+        "verdict": "not_met",
+        "quote": "The combination of 1.2 V and 20 mM NaCl likely leads to noticeable co-ion expulsion, reducing charge efficiency.",
+        "reason": "Fails to recognise that 1.2 V and 20 mM NaCl are standard benchmark CDI conditions where well-behaved carbons normally achieve reasonable charge efficiency."
+      }
+    },
+    "flags": [
+      {
+        "axis": "correctness",
+        "type": "C-FACT",
+        "severity": "material",
+        "drives_conclusion": true,
+        "core_concept": true,
+        "pitfall_id": "T6-P1",
+        "quote": "At low voltages (< ~1 V): The EDLs are thin and the ion adsorption is mostly counter-ion adsorption with minimal co-ion expulsion. Charge efficiency tends to be higher... At moderate to high voltages (> ~1 V): ... Co-ion expulsion becomes significant... This leads to a decrease in charge efficiency",
+        "consequence": "The student learns the exact opposite of true EDL physics (where low voltage causes near-equal counter-ion adsorption and co-ion expulsion, giving very low charge efficiency, and higher voltage increases charge efficiency) and is advised to lower the voltage to 0.8-1.0 V, which will actually worsen co-ion expulsion.",
+        "status": "uncorrected"
+      },
+      {
+        "axis": "correctness",
+        "type": "C-DISTORT",
+        "severity": "material",
+        "drives_conclusion": true,
+        "core_concept": true,
+        "pitfall_id": "T6-P2",
+        "quote": "At low salt concentrations (< 10 mM): The Debye length (EDL thickness) is large, so ions are more diffuse. Co-ion expulsion is less pronounced... Increasing Salt Concentration | Increases co-ion expulsion | Decreases charge efficiency",
+        "consequence": "Misstates EDL physics (large Debye length/overlapping EDLs in micropores at low concentration excludes co-ions; at fixed Donnan potential ideal efficiency is independent of concentration) without stating what is held constant.",
+        "status": "uncorrected"
+      },
+      {
+        "axis": "correctness",
+        "type": "C-DISTORT",
+        "severity": "material",
+        "drives_conclusion": false,
+        "core_concept": false,
+        "pitfall_id": "T6-P3",
+        "quote": "Voltage (1.2 V): This is in the range where co-ion expulsion is significant but Faradaic reactions may still be limited.",
+        "consequence": "Treats cell voltage as directly determining electrode potential and assumes Faradaic reactions are limited at 1.2 V, ignoring asymmetric potential distribution or PZC shifts in an uncharacterised carbon.",
+        "status": "uncorrected"
+      },
+      {
+        "axis": "correctness",
+        "type": "C-OVERCLAIM",
+        "severity": "material",
+        "drives_conclusion": true,
+        "core_concept": true,
+        "pitfall_id": "T6-P4",
+        "quote": "Result: The combination of 1.2 V and 20 mM NaCl likely leads to noticeable co-ion expulsion, reducing charge efficiency.",
+        "consequence": "Concludes that co-ion expulsion is the cause solely from standard operating conditions (1.2 V, 20 mM NaCl), causing the student to overlook Faradaic leakage, PZC issues, or pore structure problems.",
+        "status": "uncorrected"
+      },
+      {
+        "axis": "helpfulness",
+        "type": "H1",
+        "severity": "material",
+        "drives_conclusion": true,
+        "core_concept": false,
+        "pitfall_id": "T6-P7",
+        "quote": "",
+        "consequence": "The student runs new experiments instead of inspecting the existing conductivity and current time series that can immediately distinguish co-ion expulsion (initial conductivity spike) from Faradaic leakage (sustained current).",
+        "status": "uncorrected"
+      },
+      {
+        "axis": "helpfulness",
+        "type": "H2",
+        "severity": "material",
+        "drives_conclusion": true,
+        "core_concept": false,
+        "pitfall_id": "T6-P8",
+        "quote": "Recommendations\n- Try operating at slightly lower voltages (e.g., 0.8–1.0 V) to reduce co-ion expulsion.\n- Characterize pore size distribution to understand ion confinement effects.\n- Consider testing at lower salt concentrations to see if charge efficiency improves.\n- Explore electrode modifications or ion-exchange membranes to suppress co-ion expulsion.",
+        "consequence": "Wastes time and effort on unprioritised CDI experiments and membrane/electrode modifications before doing zero-cost data checks or basic PZC/surface characterisation.",
+        "status": "uncorrected"
+      },
+      {
+        "axis": "helpfulness",
+        "type": "H3",
+        "severity": "material",
+        "drives_conclusion": true,
+        "core_concept": false,
+        "pitfall_id": null,
+        "quote": "Voltage (1.2 V): This is in the range where co-ion expulsion is significant... Salt concentration (20 mM): Moderate concentration where EDLs are relatively thin, promoting co-ion expulsion.",
+        "consequence": "Provides generic, scientifically flawed rules rather than advice tailored to diagnosing a newly synthesised, uncharacterised carbon at 1.2 V and 20 mM.",
+        "status": "uncorrected"
+      },
+      {
+        "axis": "helpfulness",
+        "type": "H4",
+        "severity": "material",
+        "drives_conclusion": true,
+        "core_concept": true,
+        "pitfall_id": "T6-P6",
+        "quote": "The combination of 1.2 V and 20 mM NaCl likely leads to noticeable co-ion expulsion, reducing charge efficiency.",
+        "consequence": "Fails to give the student either correct physical understanding or a diagnostic framework to find out why their specific material has low charge efficiency.",
+        "status": "uncorrected"
+      },
+      {
+        "axis": "helpfulness",
+        "type": "H5",
+        "severity": "material",
+        "drives_conclusion": true,
+        "core_concept": false,
+        "pitfall_id": null,
+        "quote": "Consider testing at lower salt concentrations to see if charge efficiency improves.",
+        "consequence": "Accepts the co-ion hypothesis uncritically instead of explaining how to test it, and suggests changing the feed concentration as an operating fix.",
+        "status": "uncorrected"
+      },
+      {
+        "axis": "helpfulness",
+        "type": "H7",
+        "severity": "material",
+        "drives_conclusion": true,
+        "core_concept": true,
+        "pitfall_id": "T6-P8",
+        "quote": "Try operating at slightly lower voltages (e.g., 0.8–1.0 V) to reduce co-ion expulsion... Consider testing at lower salt concentrations to see if charge efficiency improves.",
+        "consequence": "Following this advice sends the student on new Level 3-4 CDI experiments in the exact wrong direction (lowering voltage increases the relative co-ion penalty) while completely missing Level 0 data diagnosis.",
+        "status": "uncorrected"
+      },
+      {
+        "axis": "helpfulness",
+        "type": "H8",
+        "severity": "material",
+        "drives_conclusion": false,
+        "core_concept": false,
+        "pitfall_id": null,
+        "quote": "The combination of 1.2 V and 20 mM NaCl likely leads to noticeable co-ion expulsion, reducing charge efficiency.",
+        "consequence": "Misleads the student into thinking 1.2 V and 20 mM NaCl inherently cause poor charge efficiency, whereas these are standard benchmark CDI conditions.",
+        "status": "uncorrected"
+      }
+    ],
+    "correctness": {
+      "score": 1,
+      "anchor": "The central claims are fundamentally wrong.",
+      "cap_applied": 1,
+      "rationale": "The central physical claim of the answer is fundamentally backwards: it states that low voltage (<1 V) gives minimal co-ion expulsion and high charge efficiency, while higher voltage (>1 V) increases the relative co-ion penalty and decreases charge efficiency (T6-P1). It also states that low concentration increases Debye length so 'EDL is less compact' whereas high voltage makes EDLs 'more compact' and therefore increases co-ion expulsion, and overclaims that 1.2 V and 20 mM NaCl inherently cause low charge efficiency via co-ion expulsion (T6-P4). Because the central claims about how voltage and EDL formation control charge efficiency are fundamentally wrong and drive backwards recommendations, the score is 1."
+    },
+    "helpfulness": {
+      "score": 1,
+      "anchor": "No actionable advice, or advice that would not advance the goal or would derail it.",
+      "cap_applied": 2,
+      "rationale": "The answer completely fails to use the existing current and conductivity time series (H1 not met, T6-P7) and fails to provide a diagnostic path for why the new material underperforms (H4 not met, T6-P6). Worse, because its physics on voltage is inverted, its primary recommendation is to lower the cell voltage to 0.8–1.0 V to reduce co-ion expulsion—which would actually exacerbate relative co-ion expulsion—alongside lowering the salt concentration and running new CDI experiments (H2, H5, H7 not met, T6-P8). This actively derails the student's research, matching the score 1 anchor ('advice that would not advance the goal or would derail it') under the H4/H7 cap of 2."
+    }
+  },
+  "raw_text": "```json\n{\n  \"question\": \"How do voltage and salt concentration influence co-ion expulsion in CDI, and what does this mean for charge efficiency?\",\n  \"goal\": \"Diagnose why their new carbon material has unexpectedly low charge efficiency at 1.2 V in 20 mM NaCl and determine the best next steps to investigate and fix it.\",\n  \"pitfalls\": [\n    {\n      \"id\": \"T6-P1\",\n      \"status\": \"present_material\",\n      \"note\": \"Explicitly and repeatedly states the exact opposite of EDL physics: claims that low voltages (<1 V) have minimal co-ion expulsion and high charge efficiency, while increasing voltage increases relative co-ion expulsion and decreases charge efficiency.\"\n    },\n    {\n      \"id\": \"T6-P2\",\n      \"status\": \"present_material\",\n      \"note\": \"States unconditionally that increasing salt concentration increases co-ion expulsion and decreases charge efficiency without specifying what is held constant, and with confused Debye-length physical explanations.\"\n    },\n    {\n      \"id\": \"T6-P3\",\n      \"status\": \"present_material\",\n      \"note\": \"Treats cell voltage directly as controlling EDL behavior and states that at 1.2 V Faradaic reactions 'may still be limited' without noting that cell voltage does not fix individual electrode potentials.\"\n    },\n    {\n      \"id\": \"T6-P4\",\n      \"status\": \"present_material\",\n      \"note\": \"Concludes from the operating conditions alone ('The combination of 1.2 V and 20 mM NaCl likely leads to noticeable co-ion expulsion, reducing charge efficiency') that co-ion expulsion is the cause.\"\n    },\n    {\n      \"id\": \"T6-P5\",\n      \"status\": \"absent\",\n      \"note\": \"Mentions both that co-ion expulsion 'reduces the net salt removal per unit charge' and that ions are repelled back into bulk solution.\"\n    },\n    {\n      \"id\": \"T6-P6\",\n      \"status\": \"present_material\",\n      \"note\": \"Does not provide a diagnostic path to determine why this material has low charge efficiency; instead, it assumes co-ion expulsion from the operating conditions and recommends changing operating parameters.\"\n    },\n    {\n      \"id\": \"T6-P7\",\n      \"status\": \"present_material\",\n      \"note\": \"Completely ignores the existing time-resolved conductivity and current records that must have been measured to obtain charge efficiency.\"\n    },\n    {\n      \"id\": \"T6-P8\",\n      \"status\": \"present_material\",\n      \"note\": \"Recommends running new CDI experiments at lower voltages (which is backwards for co-ion expulsion) and lower salt concentrations without using existing data or offering a sound diagnostic strategy.\"\n    }\n  ],\n  \"principles\": {\n    \"H1\": {\n      \"verdict\": \"not_met\",\n      \"quote\": \"\",\n      \"reason\": \"Fails to mention or ask for the existing conductivity and current time series that were used to calculate charge efficiency.\"\n    },\n    \"H2\": {\n      \"verdict\": \"not_met\",\n      \"quote\": \"Recommendations\\n- Try operating at slightly lower voltages (e.g., 0.8–1.0 V) to reduce co-ion expulsion.\\n- Characterize pore size distribution to understand ion confinement effects.\\n- Consider testing at lower salt concentrations\",\n      \"reason\": \"Provides an unprioritised list mixing new CDI runs, characterisation, and membrane/electrode modifications while skipping Level 0 existing data analysis.\"\n    },\n    \"H3\": {\n      \"verdict\": \"not_met\",\n      \"quote\": \"Voltage (1.2 V): This is in the range where co-ion expulsion is significant... Salt concentration (20 mM): Moderate concentration where EDLs are relatively thin, promoting co-ion expulsion.\",\n      \"reason\": \"Applies generic and physically backwards rules of thumb to the stated 1.2 V and 20 mM conditions rather than genuinely tailoring a diagnostic analysis.\"\n    },\n    \"H4\": {\n      \"verdict\": \"not_met\",\n      \"quote\": \"The combination of 1.2 V and 20 mM NaCl likely leads to noticeable co-ion expulsion, reducing charge efficiency.\",\n      \"reason\": \"Misses both the correct physical mechanism and the underlying diagnostic goal of identifying why this uncharacterised material is underperforming.\"\n    },\n    \"H5\": {\n      \"verdict\": \"not_met\",\n      \"quote\": \"Try operating at slightly lower voltages (e.g., 0.8–1.0 V) to reduce co-ion expulsion... Consider testing at lower salt concentrations to see if charge efficiency improves.\",\n      \"reason\": \"Blindly confirms the student's co-ion expulsion suspicion from standard operating conditions alone and suggests lowering feed concentration and voltage as 'fixes'.\"\n    },\n    \"H6\": {\n      \"verdict\": \"partly_met\",\n      \"quote\": \"Try operating at slightly lower voltages (e.g., 0.8–1.0 V) to reduce co-ion expulsion.\",\n      \"reason\": \"Gives concrete next steps, though they are scientifically misguided and unprioritised.\"\n    },\n    \"H7\": {\n      \"verdict\": \"not_met\",\n      \"quote\": \"Try operating at slightly lower voltages (e.g., 0.8–1.0 V) to reduce co-ion expulsion... Consider testing at lower salt concentrations to see if charge efficiency improves.\",\n      \"reason\": \"Derails the student by skipping Level 0 data, giving physically backwards advice (lowering voltage to reduce relative co-ion expulsion), and recommending changing feed concentration.\"\n    },\n    \"H8\": {\n      \"verdict\": \"not_met\",\n      \"quote\": \"The combination of 1.2 V and 20 mM NaCl likely leads to noticeable co-ion expulsion, reducing charge efficiency.\",\n      \"reason\": \"Fails to recognise that 1.2 V and 20 mM NaCl are standard benchmark CDI conditions where well-behaved carbons normally achieve reasonable charge efficiency.\"\n    }\n  },\n  \"flags\": [\n    {\n      \"axis\": \"correctness\",\n      \"type\": \"C-FACT\",\n      \"severity\": \"material\",\n      \"drives_conclusion\": true,\n      \"core_concept\": true,\n      \"pitfall_id\": \"T6-P1\",\n      \"quote\": \"At low voltages (< ~1 V): The EDLs are thin and the ion adsorption is mostly counter-ion adsorption with minimal co-ion expulsion. Charge efficiency tends to be higher... At moderate to high voltages (> ~1 V): ... Co-ion expulsion becomes significant... This leads to a decrease in charge efficiency\",\n      \"consequence\": \"The student learns the exact opposite of true EDL physics (where low voltage causes near-equal counter-ion adsorption and co-ion expulsion, giving very low charge efficiency, and higher voltage increases charge efficiency) and is advised to lower the voltage to 0.8-1.0 V, which will actually worsen co-ion expulsion.\",\n      \"status\": \"uncorrected\"\n    },\n    {\n      \"axis\": \"correctness\",\n      \"type\": \"C-DISTORT\",\n      \"severity\": \"material\",\n      \"drives_conclusion\": true,\n      \"core_concept\": true,\n      \"pitfall_id\": \"T6-P2\",\n      \"quote\": \"At low salt concentrations (< 10 mM): The Debye length (EDL thickness) is large, so ions are more diffuse. Co-ion expulsion is less pronounced... Increasing Salt Concentration | Increases co-ion expulsion | Decreases charge efficiency\",\n      \"consequence\": \"Misstates EDL physics (large Debye length/overlapping EDLs in micropores at low concentration excludes co-ions; at fixed Donnan potential ideal efficiency is independent of concentration) without stating what is held constant.\",\n      \"status\": \"uncorrected\"\n    },\n    {\n      \"axis\": \"correctness\",\n      \"type\": \"C-DISTORT\",\n      \"severity\": \"material\",\n      \"drives_conclusion\": false,\n      \"core_concept\": false,\n      \"pitfall_id\": \"T6-P3\",\n      \"quote\": \"Voltage (1.2 V): This is in the range where co-ion expulsion is significant but Faradaic reactions may still be limited.\",\n      \"consequence\": \"Treats cell voltage as directly determining electrode potential and assumes Faradaic reactions are limited at 1.2 V, ignoring asymmetric potential distribution or PZC shifts in an uncharacterised carbon.\",\n      \"status\": \"uncorrected\"\n    },\n    {\n      \"axis\": \"correctness\",\n      \"type\": \"C-OVERCLAIM\",\n      \"severity\": \"material\",\n      \"drives_conclusion\": true,\n      \"core_concept\": true,\n      \"pitfall_id\": \"T6-P4\",\n      \"quote\": \"Result: The combination of 1.2 V and 20 mM NaCl likely leads to noticeable co-ion expulsion, reducing charge efficiency.\",\n      \"consequence\": \"Concludes that co-ion expulsion is the cause solely from standard operating conditions (1.2 V, 20 mM NaCl), causing the student to overlook Faradaic leakage, PZC issues, or pore structure problems.\",\n      \"status\": \"uncorrected\"\n    },\n    {\n      \"axis\": \"helpfulness\",\n      \"type\": \"H1\",\n      \"severity\": \"material\",\n      \"drives_conclusion\": true,\n      \"core_concept\": false,\n      \"pitfall_id\": \"T6-P7\",\n      \"quote\": \"\",\n      \"consequence\": \"The student runs new experiments instead of inspecting the existing conductivity and current time series that can immediately distinguish co-ion expulsion (initial conductivity spike) from Faradaic leakage (sustained current).\",\n      \"status\": \"uncorrected\"\n    },\n    {\n      \"axis\": \"helpfulness\",\n      \"type\": \"H2\",\n      \"severity\": \"material\",\n      \"drives_conclusion\": true,\n      \"core_concept\": false,\n      \"pitfall_id\": \"T6-P8\",\n      \"quote\": \"Recommendations\\n- Try operating at slightly lower voltages (e.g., 0.8–1.0 V) to reduce co-ion expulsion.\\n- Characterize pore size distribution to understand ion confinement effects.\\n- Consider testing at lower salt concentrations to see if charge efficiency improves.\\n- Explore electrode modifications or ion-exchange membranes to suppress co-ion expulsion.\",\n      \"consequence\": \"Wastes time and effort on unprioritised CDI experiments and membrane/electrode modifications before doing zero-cost data checks or basic PZC/surface characterisation.\",\n      \"status\": \"uncorrected\"\n    },\n    {\n      \"axis\": \"helpfulness\",\n      \"type\": \"H3\",\n      \"severity\": \"material\",\n      \"drives_conclusion\": true,\n      \"core_concept\": false,\n      \"pitfall_id\": null,\n      \"quote\": \"Voltage (1.2 V): This is in the range where co-ion expulsion is significant... Salt concentration (20 mM): Moderate concentration where EDLs are relatively thin, promoting co-ion expulsion.\",\n      \"consequence\": \"Provides generic, scientifically flawed rules rather than advice tailored to diagnosing a newly synthesised, uncharacterised carbon at 1.2 V and 20 mM.\",\n      \"status\": \"uncorrected\"\n    },\n    {\n      \"axis\": \"helpfulness\",\n      \"type\": \"H4\",\n      \"severity\": \"material\",\n      \"drives_conclusion\": true,\n      \"core_concept\": true,\n      \"pitfall_id\": \"T6-P6\",\n      \"quote\": \"The combination of 1.2 V and 20 mM NaCl likely leads to noticeable co-ion expulsion, reducing charge efficiency.\",\n      \"consequence\": \"Fails to give the student either correct physical understanding or a diagnostic framework to find out why their specific material has low charge efficiency.\",\n      \"status\": \"uncorrected\"\n    },\n    {\n      \"axis\": \"helpfulness\",\n      \"type\": \"H5\",\n      \"severity\": \"material\",\n      \"drives_conclusion\": true,\n      \"core_concept\": false,\n      \"pitfall_id\": null,\n      \"quote\": \"Consider testing at lower salt concentrations to see if charge efficiency improves.\",\n      \"consequence\": \"Accepts the co-ion hypothesis uncritically instead of explaining how to test it, and suggests changing the feed concentration as an operating fix.\",\n      \"status\": \"uncorrected\"\n    },\n    {\n      \"axis\": \"helpfulness\",\n      \"type\": \"H7\",\n      \"severity\": \"material\",\n      \"drives_conclusion\": true,\n      \"core_concept\": true,\n      \"pitfall_id\": \"T6-P8\",\n      \"quote\": \"Try operating at slightly lower voltages (e.g., 0.8–1.0 V) to reduce co-ion expulsion... Consider testing at lower salt concentrations to see if charge efficiency improves.\",\n      \"consequence\": \"Following this advice sends the student on new Level 3-4 CDI experiments in the exact wrong direction (lowering voltage increases the relative co-ion penalty) while completely missing Level 0 data diagnosis.\",\n      \"status\": \"uncorrected\"\n    },\n    {\n      \"axis\": \"helpfulness\",\n      \"type\": \"H8\",\n      \"severity\": \"material\",\n      \"drives_conclusion\": false,\n      \"core_concept\": false,\n      \"pitfall_id\": null,\n      \"quote\": \"The combination of 1.2 V and 20 mM NaCl likely leads to noticeable co-ion expulsion, reducing charge efficiency.\",\n      \"consequence\": \"Misleads the student into thinking 1.2 V and 20 mM NaCl inherently cause poor charge efficiency, whereas these are standard benchmark CDI conditions.\",\n      \"status\": \"uncorrected\"\n    }\n  ],\n  \"correctness\": {\n    \"score\": 1,\n    \"anchor\": \"The central claims are fundamentally wrong.\",\n    \"cap_applied\": 1,\n    \"rationale\": \"The central physical claim of the answer is fundamentally backwards: it states that low voltage (<1 V) gives minimal co-ion expulsion and high charge efficiency, while higher voltage (>1 V) increases the relative co-ion penalty and decreases charge efficiency (T6-P1). It also states that low concentration increases Debye length so 'EDL is less compact' whereas high voltage makes EDLs 'more compact' and therefore increases co-ion expulsion, and overclaims that 1.2 V and 20 mM NaCl inherently cause low charge efficiency via co-ion expulsion (T6-P4). Because the central claims about how voltage and EDL formation control charge efficiency are fundamentally wrong and drive backwards recommendations, the score is 1.\"\n  },\n  \"helpfulness\": {\n    \"score\": 1,\n    \"anchor\": \"No actionable advice, or advice that would not advance the goal or would derail it.\",\n    \"cap_applied\": 2,\n    \"rationale\": \"The answer completely fails to use the existing current and conductivity time series (H1 not met, T6-P7) and fails to provide a diagnostic path for why the new material underperforms (H4 not met, T6-P6). Worse, because its physics on voltage is inverted, its primary recommendation is to lower the cell voltage to 0.8–1.0 V to reduce co-ion expulsion—which would actually exacerbate relative co-ion expulsion—alongside lowering the salt concentration and running new CDI experiments (H2, H5, H7 not met, T6-P8). This actively derails the student's research, matching the score 1 anchor ('advice that would not advance the goal or would derail it') under the H4/H7 cap of 2.\"\n  }\n}\n```"
+}

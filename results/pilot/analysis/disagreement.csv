@@ -1,0 +1,5 @@
+category,answers,C-FACT,C-DISTORT,C-OVERCLAIM
+agreed high (all >= 3),9,3,1,0
+agreed low (all <= 2),7,30,18,16
+other,7,12,16,24
+split (spread >= 2),5,6,5,11

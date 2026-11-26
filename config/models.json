@@ -1,0 +1,46 @@
+{
+  "candidates": {
+    "sol": {
+      "id": "openai/gpt-6.1-sol",
+      "settings": {"max_tokens": 6144, "reasoning": {"effort": "low"}},
+      "timeout": 240
+    },
+    "claude": {
+      "id": "anthropic/claude-sonnet-5.5",
+      "settings": {"max_tokens": 6144, "reasoning": {"effort": "low"}},
+      "timeout": 240
+    },
+    "gemini": {
+      "id": "google/gemini-4-argon",
+      "settings": {"max_tokens": 6144, "reasoning": {"effort": "low"}},
+      "timeout": 240
+    },
+    "mini": {
+      "id": "openai/gpt-4.1-mini",
+      "settings": {"max_tokens": 4096},
+      "timeout": 120
+    }
+  },
+  "graders": {
+    "sol": {
+      "id": "openai/gpt-6.1-sol",
+      "settings": {"max_tokens": 6144, "reasoning": {"effort": "low"}},
+      "timeout": 240
+    },
+    "claude": {
+      "id": "anthropic/claude-sonnet-5.5",
+      "settings": {"max_tokens": 6144, "reasoning": {"effort": "low"}},
+      "timeout": 240
+    },
+    "gemini": {
+      "id": "google/gemini-4-argon",
+      "settings": {"max_tokens": 6144, "reasoning": {"effort": "low"}},
+      "timeout": 240
+    }
+  },
+  "fallback_prices_usd_per_mtok": {
+    "_note": "Used only by `cdieval plan` when live OpenRouter pricing cannot be fetched. Rough estimates from the 2026-11 hackathon runs.",
+    "default": {"input": 2.0, "output": 10.0},
+    "openai/gpt-4.1-mini": {"input": 0.4, "output": 1.6}
+  }
+}

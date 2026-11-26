@@ -1,0 +1,5 @@
+grader,n,correctness_mean_abs_error,helpfulness_mean_abs_error,correctness_exact,helpfulness_exact
+(median of graders),13,0.23,0.31,0.77,0.69
+claude,13,0.31,0.31,0.69,0.69
+gemini,13,0.38,0.23,0.69,0.77
+sol,13,0.31,0.38,0.69,0.69

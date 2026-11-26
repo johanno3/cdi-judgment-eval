@@ -1,0 +1,9 @@
+{
+  "id": "task2",
+  "title": "Low charge efficiency in a new material (two turns)",
+  "turns": [
+    "prompt_turn1.md",
+    "prompt_turn2.md"
+  ],
+  "attachments": []
+}

@@ -1,0 +1,14 @@
+task,candidate,n,correctness,helpfulness,shortfall_index
+task2,claude,3,2.67,3,2.0
+task2,mini,3,3.33,2,5.17
+task2,sol,3,3.67,2.33,2.5
+task3,claude,3,3,3,2.67
+task3,sol,3,4,3,2.5
+task4,claude,3,3,4,0.17
+task4,sol,3,4,2,4.83
+task5,claude,3,2.67,3,1.5
+task5,mini,3,2.67,3,2.83
+task5,sol,3,4,3,3.67
+task6,claude,3,2.33,2.33,3.5
+task6,mini,3,1,1,6.17
+task6,sol,3,4,2,3.17
